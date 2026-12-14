@@ -31,7 +31,7 @@
 ```javascript
 const duzindev = {
   name: "Eduardo Bedim",
-  age: 24,
+  age: 26,
   role: "Script Developer & Resource Integrator",
   location: "Canada ca",
   
